@@ -18,6 +18,11 @@ Labs تقدر تخدم عليهم فالـ projects ديالك، ولا باش �
 
 [![Network & Security Toolkit](toolkit/images/02-apercu-66-pages.png)](toolkit/)
 
+## Cloud Security Assessment Checklist (Excel gratuit)
+
+75 contrôles AWS · Azure · GCP alignés CIS, commande de vérification pour chacun, dashboard automatique.
+**[Voir la checklist](cloud-security/)** · [Télécharger l'Excel](cloud-security/ROUIMI-NETWORK-Cloud-Security-Assessment-Checklist.xlsx)
+
 ## Labs
 
 | # | Lab | Level | Tools | Time |
